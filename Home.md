@@ -29,6 +29,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 031: Lab 2 - GDB and Pointers](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-031:-Lab-2-%E2%80%90-GDB-and-Pointers)**
   Explores GDB debugging techniques, array copying procedures, pointer manipulation, and memory-safe program structures in C.
 
+* **[CSE 031: Lab 3 - Memory in C](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-031:-Lab-3-%E2%80%90-Memory-in-C)**
+  Explores dynamic memory allocation, array manipulation, struct definition, and linked list operations in C and deepens my understanding of heap-allocated memory, custom node structures, and recursive data structures such as linked lists.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
