@@ -18,7 +18,11 @@ Lab 01: Introduction to C
 
 ---
 ## Overview
-This project explores foundational system concepts, including pointer arithmetic, procedural logic, and memory-safe input handling in C.
+This lab will help me become familiar with the C programming language and the tools available to you on Linux (and Linux-based) systems. In this exercise, I may do my work on the lab systems directly to minimize any headaches at the beginning of the semester. It was a good time during the first week for exploring my other options (e.g., setting up the coding environment on my own systems).
+
+The goal of this lab is to refresh my programming skills and create simple programs that will display output to the console, read input from the user, use conditional and loop statements in C, and perform some simple error handling.
+
+Note: I need to have a separate program for each of the parts of this lab. When I submit my assignment through CatCourses Canvas, make sure that ALL PARTS are included.
 
 ## Private Repository Structure
 The original private workspace consists of the following components:
