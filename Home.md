@@ -23,8 +23,11 @@ Welcome! This GitHub Wiki serves as the central directory for my software engine
 
 Explore technical documentation, system architecture overviews, and sanitized code walkthroughs for my projects below:
 
-* **[[CSE-031-Lab-1-Introduction-to-C]]**  
+* **[CSE 031: Lab 1 - Introduction to C](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-031:-Lab-1-%E2%80%90-Introduction-to-C)**  
   Explores foundational C system concepts, including pointer arithmetic, procedural logic, floating-point precision, and memory-safe input handling.
+
+* **[CSE 031: Lab 2 - GDB and Pointers](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-031:-Lab-2-%E2%80%90-GDB-and-Pointers)**
+  Explores GDB debugging techniques, array copying procedures, pointer manipulation, and memory-safe program structures in C.
 
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
@@ -38,6 +41,8 @@ Coursework at **UC Merced** provides the theoretical and practical foundation fo
 * **Instructor:** Santosh Chandrasekhar  
 * **Term:** Spring 2025  
 * **Course Description:** Exposes students to the underlying structure of machines. Starting from C programming, pointers, data representation, MIPS instruction-set, Compilation process and down to Hardware implementation.
+
+*(Additional courses will be added here as documentation is published.)*
 
 ---
 
