@@ -75,3 +75,8 @@ int main() {
     return 0;
 }
 ```
+---
+#### Key Technical Takeaways
+  *   **Compilation Flow:** Analyzed compiler behavior and optimization flags by tracing the output of `a.out` against raw code executions.
+  *   **System Profiling:** Documented terminal environment variables and text formatting constraints within `tpsAnswers.txt`.
+---
