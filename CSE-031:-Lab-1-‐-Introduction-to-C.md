@@ -23,7 +23,7 @@ This lab will help me become familiar with the C programming language and the to
 The goal of this lab is to refresh my programming skills and create simple programs that will display output to the console, read input from the user, use conditional and loop statements in C, and perform some simple error handling.
 
 Note: I need to have a separate program for each of the parts of this lab. When I submit my assignment through CatCourses Canvas, make sure that ALL PARTS are included.
-
+---
 ## Private Repository Structure
 The original private workspace consists of the following components:
 *   `averages.c` — The primary engine handling dynamic numeric analysis and statistical calculation.
