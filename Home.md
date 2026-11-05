@@ -32,6 +32,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 031: Lab 3 - Memory in C](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-031:-Lab-3-%E2%80%90-Memory-in-C)**
   Explores dynamic memory allocation, array manipulation, struct definition, and linked list operations in C and deepens my understanding of heap-allocated memory, custom node structures, and recursive data structures such as linked lists.
 
+* **[CSE 031: Lab 4 - More Memory in C](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-031:-Lab-4-%E2%80%90-More-Memory-in-C)**
+  Explores multidimensional arrays, dynamic memory allocation for 2D structures, matrix multiplication algorithms, and memory casting in C, and understands how contiguous memory blocks represent multi-dimensional matrices and how to manage data type casting safely.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
