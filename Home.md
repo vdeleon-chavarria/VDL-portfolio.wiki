@@ -50,6 +50,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 031: Lab 9 - Machine Language](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-031:-Lab-9-%E2%80%90-Machine-Language)**
   Explores advanced MIPS assembly subroutines, memory alignment rules, stack preservation, and integration workflows. Solidifies low-level execution concepts, complex argument passing, and structured technical documentation.
 
+* **[CSE 031: Lab 10 - Cache](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-031:-Lab-10-%E2%80%90-Cache)**
+  Concludes the low-level systems coursework by exploring final system integration, advanced hardware architectures, and comprehensive technical documentation in MIPS assembly. Synthesize the quarter's learnings into robust analytical insights and structured technical problem-solving.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
