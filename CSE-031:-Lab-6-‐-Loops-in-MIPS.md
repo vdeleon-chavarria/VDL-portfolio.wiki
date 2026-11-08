@@ -44,7 +44,7 @@ Iterates through number sets to compute cumulative sums in assembly.
     *   **Key Challenge:** Tracking loop counters while accumulating totals without overflowing registers.
 ---
 ## Clean Code Sample (Sanitized Concept)
-Below is an abstract example demonstrating the style and structural patterns used in `averages.c` to securely compute datasets without data corruption:
+Below is an abstract example demonstrating conditional comparison and branching patterns used in MIPS assembly:
 
 ```s
 # MIPS Assembly snippet demonstrating conditional comparison and branching
