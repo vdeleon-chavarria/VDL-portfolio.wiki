@@ -38,6 +38,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 031: Lab 5 - Intro to MIPS](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-031:-Lab-5-%E2%80%90-Into-to-MIPS)**
   Explores MIPS assembly language programming, register management, arithmetic operations, and execution workflows using the MARS MIPS simulator.
 
+* **[CSE 031: Lab 6 - Loops in MIPS](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-030:-Lab-6-%E2%80%90-Loops-in-MIPS)**
+  Explores advanced MIPS assembly programming, conditional branching logic, stack frame management, and recursive subroutine execution. Deepens understanding of control flow structures, conditional comparisons, and register preservation using the software stack.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
