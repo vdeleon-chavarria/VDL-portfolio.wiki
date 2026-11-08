@@ -56,6 +56,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 031: Project 1 - Word Search Puzzle](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-031:-Project-1-%E2%80%90-Word-Search-Puzzle)**
   Explores multi-dimensional array parsing, string matching algorithms, dynamic memory allocation, and file input/output handling in C. Build a fully functional word search solver capable of processing custom puzzle grids and dictionary files.
 
+* **[CSE 031: Project 2 - Average Scores](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-031:-Project-2-%E2%80%90-Average-Scores)**
+  Explores statistical data processing, floating-point arithmetic, array summation, and low-level translation between C and MIPS assembly. Implements robust score calculation engines that handle dynamic inputs, file outputs, and rigorous testing routines.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
