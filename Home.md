@@ -45,7 +45,10 @@ Explore technical documentation, system architecture overviews, and sanitized co
   Explores multi-procedure programs, stack frame allocation, nested function calls, and register conventions (`$s` and `$t` registers) in MIPS assembly. Learn how high-level language function calls translate into low-level stack management and register-preservation protocols.
 
 * **[CSE 031: Lab 8 - More Procedures in MIPS](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-031:-Lab-8-%E2%80%90-More-Procedures-in-MIPS)**
-  explores advanced recursive algorithms, deep stack frame allocations, and recursive function translations in MIPS assembly. Understand how recursive function calls manage multiple activation records on the software stack.
+  Explores advanced recursive algorithms, deep stack frame allocations, and recursive function translations in MIPS assembly. Understand how recursive function calls manage multiple activation records on the software stack.
+
+* **[CSE 031: Lab 9 - Machine Language](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-031:-Lab-9-%E2%80%90-Machine-Language)**
+  Explores advanced MIPS assembly subroutines, memory alignment rules, stack preservation, and integration workflows. Solidifies low-level execution concepts, complex argument passing, and structured technical documentation.
 
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
