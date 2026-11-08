@@ -53,6 +53,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 031: Lab 10 - Cache](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-031:-Lab-10-%E2%80%90-Cache)**
   Concludes the low-level systems coursework by exploring final system integration, advanced hardware architectures, and comprehensive technical documentation in MIPS assembly. Synthesize the quarter's learnings into robust analytical insights and structured technical problem-solving.
 
+* **[CSE 031: Project 1 - Word Search Puzzle](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-031:-Project-1-%E2%80%90-Word-Search-Puzzle)**
+  Explores multi-dimensional array parsing, string matching algorithms, dynamic memory allocation, and file input/output handling in C. Build a fully functional word search solver capable of processing custom puzzle grids and dictionary files.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
