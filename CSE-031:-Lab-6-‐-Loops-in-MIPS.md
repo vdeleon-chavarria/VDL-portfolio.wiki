@@ -1,5 +1,5 @@
-# CSE031-Lab1-VDL
-Lab 01: Introduction to C
+# CSE031-Lab6-VDL
+Lab 06: Loops in MIPS
 
 ## Course Information
 **School:** University of California, Merced
