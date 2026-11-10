@@ -71,6 +71,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 100: Lab 4.1 - Heap Sort](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-4.1-%E2%80%90-Heap-Sort)**
   Explores advanced C++ modular program structure, customized Makefile build targets, automated test harness execution, and memory-safe design patterns. Build, compile, and validate structured C++ software components against rigorous test suites and performance expectations.
 
+* **[CSE 100: Lab 4.2 - Quick Sort](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-4.2-%E2%80%90-Quick-Sort)**
+  Explores advanced C++ code refactoring, system extension, optimized stream processing, and rigorous regression testing against multi-file test suites. Extend existing software modules, integrate enhanced algorithmic logic, and ensure total compliance with target output specifications.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
