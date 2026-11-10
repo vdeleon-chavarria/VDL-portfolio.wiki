@@ -74,6 +74,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 100: Lab 4.2 - Quick Sort](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-4.2-%E2%80%90-Quick-Sort)**
   Explores advanced C++ code refactoring, system extension, optimized stream processing, and rigorous regression testing against multi-file test suites. Extend existing software modules, integrate enhanced algorithmic logic, and ensure total compliance with target output specifications.
 
+* **[CSE 100: Lab 5 - Radixsort](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-5-%E2%80%90-Radixsort)**
+  Explores advanced C++ algorithms, performance optimization, custom class design, and rigorous test-driven validation workflows. Design highly efficient, memory-safe algorithms and validate them against complex multi-file test suites under strict compilation constraints.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
