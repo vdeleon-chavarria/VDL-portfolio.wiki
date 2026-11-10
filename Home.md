@@ -59,6 +59,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 031: Project 2 - Average Scores](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-031:-Project-2-%E2%80%90-Average-Scores)**
   Explores statistical data processing, floating-point arithmetic, array summation, and low-level translation between C and MIPS assembly. Implements robust score calculation engines that handle dynamic inputs, file outputs, and rigorous testing routines.
 
+* **[CSE 100: Lab 1 - Insertion Sort](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-1-%E2%80%90-Insertion-Sort)**
+  Explores foundational C++ programming paradigms, local compilation flags, executable file generation, and source-to-binary validation workflows. Establishes robust coding standards, secure file handling practices, and clean compilation routines using modern C++ toolchains. 
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
@@ -71,6 +74,11 @@ Coursework at **UC Merced** provides the theoretical and practical foundation fo
 * **Instructor:** Santosh Chandrasekhar  
 * **Term:** Spring 2025  
 * **Course Description:** Exposes students to the underlying structure of machines. Starting from C programming, pointers, data representation, MIPS instruction-set, Compilation process and down to Hardware implementation.
+
+### 2. CSE 100 – Algorithm Design and Analysis
+* **Instructor:** Hua Huang  
+* **Term:** Fall 2025  
+* **Course Description:** Introduction to the design and analysis of computer algorithms. Topics will include concepts of algorithm complexity, and various algorithmic design patterns like divide and conquer, dynamic programming and greedy algorithms. Also covers major algorithms and data structures for searching and sorting, graphs and some optimization techniques.
 
 *(Additional courses will be added here as documentation is published.)*
 
