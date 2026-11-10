@@ -62,6 +62,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 100: Lab 1 - Insertion Sort](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-1-%E2%80%90-Insertion-Sort)**
   Explores foundational C++ programming paradigms, local compilation flags, executable file generation, and source-to-binary validation workflows. Establishes robust coding standards, secure file handling practices, and clean compilation routines using modern C++ toolchains. 
 
+* **[CSE 100: Lab 2 - Merge Sort](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-2-%E2%80%90-Merge-Sort)**
+  Explores advanced C++ file input/output streams, custom Makefile build automation, and structured test-driven verification workflows. Design robust command-line utilities capable of parsing input files, processing data streams, and matching expected output benchmarks across multiple test suites.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
