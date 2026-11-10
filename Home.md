@@ -68,6 +68,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 100: Lab 3 - Divide & Conquer](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-3-%E2%80%90-Divide-&-Conquer)**
   Explores advanced C++ memory management, dynamic data structures, custom class design, and rigorous test-driven validation workflows. Implements complex memory-safe algorithms and data handlers that pass automated test suites under strict compiler constraints.
 
+* **[CSE 100: Lab 4.1 - Heap Sort](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-4.1-%E2%80%90-Heap-Sort)**
+  Explores advanced C++ modular program structure, customized Makefile build targets, automated test harness execution, and memory-safe design patterns. Build, compile, and validate structured C++ software components against rigorous test suites and performance expectations.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
