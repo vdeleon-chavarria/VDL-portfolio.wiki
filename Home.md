@@ -77,6 +77,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 100: Lab 5 - Radixsort](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-5-%E2%80%90-Radixsort)**
   Explores advanced C++ algorithms, performance optimization, custom class design, and rigorous test-driven validation workflows. Design highly efficient, memory-safe algorithms and validate them against complex multi-file test suites under strict compilation constraints.
 
+* **[CSE 100: Lab 6 - Binary Search Trees](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-6-%E2%80%90-Binary-Search-Trees)**
+  Explores advanced C++ algorithmic design, memory management, Makefile build automation, and rigorous testing workflows. Develop robust, production-grade C++ components capable of solving complex data processing tasks while adhering to strict performance and compilation standards.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
