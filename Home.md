@@ -65,6 +65,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 100: Lab 2 - Merge Sort](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-2-%E2%80%90-Merge-Sort)**
   Explores advanced C++ file input/output streams, custom Makefile build automation, and structured test-driven verification workflows. Design robust command-line utilities capable of parsing input files, processing data streams, and matching expected output benchmarks across multiple test suites.
 
+* **[CSE 100: Lab 3 - Divide & Conquer](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-3-%E2%80%90-Divide-&-Conquer)**
+  Explores advanced C++ memory management, dynamic data structures, custom class design, and rigorous test-driven validation workflows. Implements complex memory-safe algorithms and data handlers that pass automated test suites under strict compiler constraints.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
