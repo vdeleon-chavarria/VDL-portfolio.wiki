@@ -95,6 +95,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 100: Lab 11 - Minimum Spanning Tree](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-11-%E2%80%90-Minimum-Spanning-Tree)**
   Implement Prim's Algorithm in C++ to construct a Minimum Spanning Tree (MST) in a weighted, undirected graph. Gained experience with graph representations, greedy algorithms, priority queues, and optimization techniques.
 
+* **[CSE 108: Lab 1 - Python Practice](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-108:-Lab-1-%E2%80%90-Python-Practice)**
+  Focused on strengthening fundamental Python programming skills through a series of exercises involving user input, file handling, string manipulation, object-oriented programming, and data management. Gained experience with Python functions, loops, conditional statements, classes, dictionaries, JSON serialization, and exception handling.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
@@ -112,6 +115,11 @@ Coursework at **UC Merced** provides the theoretical and practical foundation fo
 * **Instructor:** Hua Huang  
 * **Term:** Fall 2025  
 * **Course Description:** Introduction to the design and analysis of computer algorithms. Topics will include concepts of algorithm complexity, and various algorithmic design patterns like divide and conquer, dynamic programming and greedy algorithms. Also covers major algorithms and data structures for searching and sorting, graphs and some optimization techniques.
+
+### 3. CSE 108 – Full Stack Web Development
+* **Instructor:** Ammon Hepworth
+* **Term:** Fall 2025  
+* **Course Description:** Explores topics related to both front end and backend web development including web security, scalable architecture, web frameworks, databases, and object relational mappers.
 
 *(Additional courses will be added here as documentation is published.)*
 
