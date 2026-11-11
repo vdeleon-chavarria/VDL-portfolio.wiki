@@ -89,6 +89,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 100: Lab 9 - BellmanFord Algorithm](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-9-%E2%80%90-BellmanFord-Algorithm)**
   Implement the Bellman-Ford algorithm in C++ to calculate shortest paths in weighted directed graphs. Gained experience with graph representations, iterative algorithms, negative-cycle detection, and algorithmic efficiency.
 
+* **[CSE 100: Lab 10 - Dynamic Programming](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-10-%E2%80%90-Dynamic-Programming)**
+  Implement Dynamic Programming in C++ to solve the Matrix Chain Multiplication problem. Gained experience with dynamic programming, multidimensional arrays, recursion, and algorithmic optimization.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
