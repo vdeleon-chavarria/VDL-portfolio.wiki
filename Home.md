@@ -92,6 +92,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 100: Lab 10 - Dynamic Programming](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-10-%E2%80%90-Dynamic-Programming)**
   Implement Dynamic Programming in C++ to solve the Matrix Chain Multiplication problem. Gained experience with dynamic programming, multidimensional arrays, recursion, and algorithmic optimization.
 
+* **[CSE 100: Lab 11 - Minimum Spanning Tree](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-11-%E2%80%90-Minimum-Spanning-Tree)**
+  Implement Prim's Algorithm in C++ to construct a Minimum Spanning Tree (MST) in a weighted, undirected graph. Gained experience with graph representations, greedy algorithms, priority queues, and optimization techniques.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
