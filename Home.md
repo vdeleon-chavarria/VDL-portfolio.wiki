@@ -81,7 +81,7 @@ Explore technical documentation, system architecture overviews, and sanitized co
   Explores advanced C++ algorithmic design, memory management, Makefile build automation, and rigorous testing workflows. Develop robust, production-grade C++ components capable of solving complex data processing tasks while adhering to strict performance and compilation standards.
 
 * **[CSE 100: Lab 7 - Hash Table with Chainging](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-7-%E2%80%90-Hash-Table-with-Chaining)**
-  Explores advanced C++ algorithmic design, memory management, Makefile build automation, and rigorous testing workflows. Develop robust, production-grade C++ components capable of solving complex data processing tasks while adhering to strict performance and compilation standards.
+  Understand how hash tables efficiently store, search, and delete elements while handling collisions. Gained experience with C++ Standard Template Library (STL) containers, hash functions, linked lists, and basic algorithmic efficiency.
 
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
