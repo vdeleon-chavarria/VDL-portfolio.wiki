@@ -86,6 +86,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 100: Lab 8 - Strongly Connected Components](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-8-%E2%80%90-Strongly-Connected-Components)**
   Identify Strongly Connected Components (SCCs) in directed graphs using C++. Gained experience with graph representations, recursive algorithms, STL containers, and graph connectivity analysis.
 
+* **[CSE 100: Lab 9 - BellmanFord Algorithm](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-9-%E2%80%90-BellmanFord-Algorithm)**
+  Implement the Bellman-Ford algorithm in C++ to calculate shortest paths in weighted directed graphs. Gained experience with graph representations, iterative algorithms, negative-cycle detection, and algorithmic efficiency.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
