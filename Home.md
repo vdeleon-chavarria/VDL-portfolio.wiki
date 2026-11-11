@@ -83,6 +83,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 100: Lab 7 - Hash Table with Chainging](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-7-%E2%80%90-Hash-Table-with-Chaining)**
   Understand how hash tables efficiently store, search, and delete elements while handling collisions. Gained experience with C++ Standard Template Library (STL) containers, hash functions, linked lists, and basic algorithmic efficiency.
 
+* **[CSE 100: Lab 8 - Strongly Connected Components](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-100:-Lab-8-%E2%80%90-Strongly-Connected-Components)**
+  Identify Strongly Connected Components (SCCs) in directed graphs using C++. Gained experience with graph representations, recursive algorithms, STL containers, and graph connectivity analysis.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
