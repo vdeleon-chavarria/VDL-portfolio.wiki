@@ -23,61 +23,56 @@ In this assignment, I implemented a hash table that handles collisions by chaini
 ---
 ## Private Repository Structure
 The original private workspace consists of the following components:
-*   `vdeleon-chavarria.cpp` — The primary C++ source implementation defining custom data structures, algorithms, and stream processing logic.
-*   `vdeleon-chavarria.exe` — The compiled binary executable generated via automated local build targets.
-*   `Makefile` — Build automation configuration managing optimization flags, dependency rules, and clean targets.   
-*   `Grade` & `result` — Automated grading scripts and execution logs.
-*   `testfiles/` — Directory containing benchmark input test cases (`t1` through `t5`) and expected output validations (`o1` through `o5`).
+*   `vdeleon-chavarria.cpp` — Main C++ implementation of the hash table and its operations.
+*   `Makefile` — Automates the compilation process.   
+*   `Grade` — Bash script for automated testing.
+*   `testfiles/` — Contains test inputs and expected outputs.
+*   `result` — Stores testing results for comparison.
 ---
 ## Architectural Breakdown
-1. Algorithmic Implementation (`vdeleon-chavarria.cpp`)
-Implements sophisticated data transformation routines with an emphasis on memory safety, efficiency, and clean code patterns.
-    *   **Key Challenge:** Managing dynamic memory allocations and handling large input scales without performance bottlenecks.
-    *   **Design Choice:** Utilized standard template libraries, efficient searching algorithms, and RAII principles.
+1. Hash Table Structure (`vdeleon-chavarria.cpp`)
+The program implements a hash table using a vector of linked lists to organize integer keys.
+    *   **Key Challenge:** Handling hash collisions without losing existing elements.
+    *   **Design Choice:** Used separate chaining with STL containers to manage keys sharing the same hash index.
 
-2. Automated Build & Test Validation (`Makefile` & `testfiles/`)
-Automates the compilation cycle with rigorous optimization rules and verifies correctness against multi-file test benches.
-    *   **Key Challenge:** Ensuring absolute output parity across all test vectors under strict compiler optimization flags.
-    *   **Design Choice:** Configured Makefile targets to automate building and diff-based regression testing against o1–o5.
+2. Hash Table Operations
+The program supports insertion, searching, and deletion of integer keys.
+    *   **Key Challenge:** Maintaining correct behavior when multiple keys occupy the same bucket.
+    *   **Design Choice:** Applied linked-list traversal and iterator-based operations to manage stored elements.
+
+3. Input Processing & Testing
+The program processes user commands and produces formatted results.
+    *   **Design Choice:** Used a command-driven interface to manage operations.
+    *   **Testing:** Validated program behavior using predefined test cases and automated output comparisons.
 ---
 ## Clean Code Sample (Sanitized Concept)
-Below is an abstract example demonstrating performance-optimized data processing and resource management patterns in C++:
+Below is a simplified example that demonstrates the general concept of hash-based indexing without revealing the project's implementation.
 
 ```cpp
 #include <iostream>
-#include <vector>
-#include <algorithm>
 
-class AdvancedDataProcessor {
-private:
-    std::vector<int> internal_cache;
+using namespace std;
 
-public:
-    explicit AdvancedDataProcessor(size_t initial_size) {
-        internal_cache.reserve(initial_size);
-    }
-
-    void load_records(const std::vector<int>& input_stream) {
-        internal_cache = input_stream;
-        std::sort(internal_cache.begin(), internal_cache.end());
-    }
-
-    void perform_lookup(int target) const {
-        bool found = std::binary_search(internal_cache.begin(), internal_cache.end(), target);
-        std::cout << "Target value " << target << (found ? " located" : " not located") << " in cache." << std::endl;
-    }
-};
+// Demonstrates basic hash index calculation
+int calculateHash(int key, int tableSize) {
+    return key % tableSize;
+}
 
 int main() {
-    AdvancedDataProcessor processor(5);
-    processor.load_records({10, 25, 42, 88, 99});
-    processor.perform_lookup(42);
+    int key = 25;
+    int tableSize = 10;
+
+    cout << "Hash Index: "
+         << calculateHash(key, tableSize)
+         << endl;
+
     return 0;
 }
 ```
 
 ---
 ## Key Technical Takeaways
-  *  **Advanced C++ Proficiency:** Mastered complex algorithmic design, custom class structuring, and memory-safe paradigms.
-  *   **Build Automation & Testing:** Strengthened capability to construct modular Makefiles and execute multi-file automated test suites.
+  *  **Hash Tables:** Learned how hash functions organize data for efficient access and modification.
+  *   **Collision Resolution:** Applied separate chaining to handle multiple keys mapping to the same bucket.
+  *   **Algorithmic Efficiency:** Explored the average-case and worst-case performance of common hash table operations.
 ---
