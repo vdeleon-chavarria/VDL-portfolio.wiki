@@ -98,6 +98,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 108: Lab 1 - Python Practice](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-108:-Lab-1-%E2%80%90-Python-Practice)**
   Focused on strengthening fundamental Python programming skills through a series of exercises involving user input, file handling, string manipulation, object-oriented programming, and data management. Gained experience with Python functions, loops, conditional statements, classes, dictionaries, JSON serialization, and exception handling.
 
+* **[CSE 108: Lab 2 - Static Webpage](http://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Lab-2-%E2%80%90-Static-Webpage)**
+  Focused on developing a multi-page website using HTML and CSS. Gained experience with HTML elements, CSS styling, webpage layouts, animations, and organizing content across multiple interconnected pages.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
