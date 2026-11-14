@@ -104,6 +104,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 108: Lab 3 - Calculator Web App](http://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-108:-Lab-3-%E2%80%90-Calculator-Web-App)**
   Focused on developing an interactive calculator web application using HTML, CSS, and JavaScript. Gained experience with JavaScript event listeners, DOM manipulation, conditional statements, and frontend interface design.
 
+* **[CSE 108: Lab 4 - Calculator React](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-108:-Lab-4-%E2%80%90-Calculator-App-using-React)**
+  Focused on developing an interactive calculator web application using React, JavaScript, and CSS. Gained experience with React functional components, React Hooks, Material UI components, event handling, and frontend interface design.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
