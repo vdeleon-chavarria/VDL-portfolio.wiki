@@ -1,5 +1,5 @@
 # CSE108-Lab3-VDL
-Lab 3: Static Webpage
+Lab 3: Calculator Web App
 
 ## Course Information
 **School:** University of California, Merced
