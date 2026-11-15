@@ -110,6 +110,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 108: Lab 5 - Grades Program](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-108:-Lab-5-%E2%80%90-Grades-Program)**
   Focused on developing an interactive student grades management website using HTML, CSS, and JavaScript. Gained experience with asynchronous JavaScript, REST API communication, HTTP requests, JSON data processing, DOM manipulation, and frontend interface design.
 
+* **[CSE 108: Lab 6 - Grades Program with REST API](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-108:-Lab-6-%E2%80%90-Grades-Program-with-REST-API)**
+  Focused on developing a full-stack student grades management application using Python, Flask, HTML, CSS, and JavaScript. Gained experience with Flask routing, REST APIs, Cross-Origin Resource Sharing (CORS), JSON-based data storage, and frontend-backend integration.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
