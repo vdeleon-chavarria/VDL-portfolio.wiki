@@ -1,5 +1,5 @@
 # CSE108-Lab6-VDL
-Lab 6: Grades Program with REST API
+Lab 7: Grades Program using SQL database
 
 ## Course Information
 **School:** University of California, Merced
