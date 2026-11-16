@@ -1,4 +1,4 @@
-# CSE108-Lab6-VDL
+# CSE108-Lab7-VDL
 Lab 7: Grades Program using SQL database
 
 ## Course Information
