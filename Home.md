@@ -116,6 +116,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 108: Lab 7 - Grades Program SQL](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-108:-Lab-7-%E2%80%90-Grades-Program-SQL)**
   Focused on developing a full-stack student grades management application using Python, Flask, SQLAlchemy, SQLite, HTML, CSS, and JavaScript. Gained experience with database models, SQLAlchemy queries, RESTful API development, and frontend-backend integration.
 
+* **[CSE 108: Lab 8 - Student Enrollment Web App](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-108:-Lab-8-%E2%80%90-Student-Enrollment)**
+  Focused on developing a full-stack course management application using Python, Flask, Flask-Login, SQLAlchemy, SQLite, HTML, CSS, and JavaScript with a project team. Gained experience with Flask-Login, user sessions, database relationships, RESTful APIs, and role-based application architecture.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
