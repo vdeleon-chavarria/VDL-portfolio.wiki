@@ -119,6 +119,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 108: Lab 8 - Student Enrollment Web App](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-108:-Lab-8-%E2%80%90-Student-Enrollment)**
   Focused on developing a full-stack course management application using Python, Flask, Flask-Login, SQLAlchemy, SQLite, HTML, CSS, and JavaScript with a project team. Gained experience with Flask-Login, user sessions, database relationships, RESTful APIs, and role-based application architecture.
 
+* **[CSE 108: Final Project - Hosted Live Web App](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-108:-Final-Project-%E2%80%90-Live-Web-App)**
+  Focused on developing Minute4Thoughts, a full-stack social media web application using Python, Flask, SQLAlchemy, SQLite, HTML, CSS, and JavaScript with a project team. Gained experience with user authentication, relational databases, RESTful APIs, file uploads, background task scheduling, and frontend-backend integration.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
