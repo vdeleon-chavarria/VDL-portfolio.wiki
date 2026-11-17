@@ -125,6 +125,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 130: Homework Assignments](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-130:-Homework-Assignments)**
   Focused on the mathematical foundations, security principles, and theoretical analysis of cryptographic systems. Explored historical encryption techniques, perfect secrecy, private-key encryption, message authentication, hash functions, and practical symmetric-key cryptographic constructions. Gained experience with mathematical proofs, probability theory, cryptanalysis, security definitions, and evaluating cryptographic algorithms against potential vulnerabilities.
 
+* **[CSE 130: Lab 1 - Vigenére Cipher](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-130:-Lab-1-%E2%80%90-Vingen%C3%A9re-Cipher)**
+  Focused on implementing Vigenère cipher cryptanalysis using the C programming language. Gained experience with cryptographic algorithms, byte manipulation, statistical analysis, file handling, and C programming.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
