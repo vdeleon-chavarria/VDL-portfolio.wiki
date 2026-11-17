@@ -122,6 +122,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 108: Final Project - Hosted Live Web App](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-108:-Final-Project-%E2%80%90-Live-Web-App)**
   Focused on developing Minute4Thoughts, a full-stack social media web application using Python, Flask, SQLAlchemy, SQLite, HTML, CSS, and JavaScript with a project team. Gained experience with user authentication, relational databases, RESTful APIs, file uploads, background task scheduling, and frontend-backend integration.
 
+* **[CSE 130: Homework Assignments](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-130:-Homework-Assignments)**
+  Focused on the mathematical foundations, security principles, and theoretical analysis of cryptographic systems. Explored historical encryption techniques, perfect secrecy, private-key encryption, message authentication, hash functions, and practical symmetric-key cryptographic constructions. Gained experience with mathematical proofs, probability theory, cryptanalysis, security definitions, and evaluating cryptographic algorithms against potential vulnerabilities.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
@@ -144,6 +147,11 @@ Coursework at **UC Merced** provides the theoretical and practical foundation fo
 * **Instructor:** Ammon Hepworth
 * **Term:** Fall 2025  
 * **Course Description:** Explores topics related to both front end and backend web development including web security, scalable architecture, web frameworks, databases, and object relational mappers.
+
+### 4. CSE 130 – Introduction to Cryptography
+* **Instructor:** Santosh Chandrasekhar
+* **Term:** Spring 2026  
+* **Course Description:** Introduces the basic theory and practice of cryptographic techniques used in computer security by exploring the inner workings, mathematical assumptions and foundations of cryptographic primitives and how to use them correctly. Topics include pseudorandom functions, one-way functions, cryptographic hashing, encryption (symmetric and public-key), message integrity, message authentication codes, digital signatures, key management, security protocols and more. Covers the necessary mathematical background, formal definitions of security and proofs of security based on precise definitions and assumptions. A strong mathematical background in probability and statistics is preferred.
 
 *(Additional courses will be added here as documentation is published.)*
 
