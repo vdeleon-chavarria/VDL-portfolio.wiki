@@ -128,6 +128,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 130: Lab 1 - Vigenére Cipher](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-130:-Lab-1-%E2%80%90-Vingen%C3%A9re-Cipher)**
   Focused on implementing Vigenère cipher cryptanalysis using the C programming language. Gained experience with cryptographic algorithms, byte manipulation, statistical analysis, file handling, and C programming.
 
+* **[CSE 130: Lab 2 - Block Cipher](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-130:-Lab-2-%E2%80%90-Block-Cipher)**
+  Focused on implementing and analyzing block cipher modes of operation using Python and the Advanced Encryption Standard (AES). Gained experience with symmetric-key cryptography, byte manipulation, image processing, error propagation, and performance benchmarking.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
