@@ -134,6 +134,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 141: Lab 1 - Scanner](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-141:-Lab-1-%E2%80%90-Scanner)**
   Focused on developing a lexical scanner using Java to recognize and process tokens from C source code. Gained experience with lexical analysis, character processing, Java classes, regular expressions, and compiler fundamentals.
 
+* **[CSE 141: Lab 2 - Parser](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-141:-Lab-2-%E2%80%90-Parser)**
+  Focused on developing a recursive descent parser using C++ to analyze the syntax of C-like source code. Gained experience with recursive descent parsing, grammar production rules, FIRST_PLUS sets, token management, and compiler architecture.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
