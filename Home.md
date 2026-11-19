@@ -131,6 +131,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 130: Lab 2 - Block Cipher](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-130:-Lab-2-%E2%80%90-Block-Cipher)**
   Focused on implementing and analyzing block cipher modes of operation using Python and the Advanced Encryption Standard (AES). Gained experience with symmetric-key cryptography, byte manipulation, image processing, error propagation, and performance benchmarking.
 
+* **[CSE 141: Lab 1 - Scanner](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-141:-Lab-1-%E2%80%90-Scanner)**
+  Focused on developing a lexical scanner using Java to recognize and process tokens from C source code. Gained experience with lexical analysis, character processing, Java classes, regular expressions, and compiler fundamentals.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
@@ -158,6 +161,11 @@ Coursework at **UC Merced** provides the theoretical and practical foundation fo
 * **Instructor:** Santosh Chandrasekhar
 * **Term:** Spring 2026  
 * **Course Description:** Introduces the basic theory and practice of cryptographic techniques used in computer security by exploring the inner workings, mathematical assumptions and foundations of cryptographic primitives and how to use them correctly. Topics include pseudorandom functions, one-way functions, cryptographic hashing, encryption (symmetric and public-key), message integrity, message authentication codes, digital signatures, key management, security protocols and more. Covers the necessary mathematical background, formal definitions of security and proofs of security based on precise definitions and assumptions. A strong mathematical background in probability and statistics is preferred.
+
+### 5. CSE 141 – Introduction to Compiler Construction
+* **Instructor:** Pengfei Su
+* **Term:** Spring 2026  
+* **Course Description:** Explores basic concepts and techniques in compiler construction. Examines topics such as, lexical analysis, finite automata, parsing, context-sensitive analysis, intermediate representation, code shape analysis, code optimizations, code generation, and register allocation.
 
 *(Additional courses will be added here as documentation is published.)*
 
