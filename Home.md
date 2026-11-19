@@ -137,6 +137,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 141: Lab 2 - Parser](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-141:-Lab-2-%E2%80%90-Parser)**
   Focused on developing a recursive descent parser using C++ to analyze the syntax of C-like source code. Gained experience with recursive descent parsing, grammar production rules, FIRST_PLUS sets, token management, and compiler architecture.
 
+* **[CSE 141: Lab 3 - Gee Parser](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-141-%E2%80%90-Lab-3:-Gee-Parser)**
+  Focused on developing a recursive descent parser for the Gee programming language using Python. Gained experience with recursive descent parsing, regular expressions, abstract syntax representations, indentation handling, and compiler fundamentals.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
