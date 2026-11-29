@@ -143,6 +143,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 141: Lab 4 - Low IR](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-141:-Lab-4-%E2%80%90-Low-IR)**
   Focused on implementing Intermediate Representation (IR) lowering using Python as part of the compiler construction process. Gained experience with compiler lowering, intermediate code generation, control-flow structures, recursive processing, and program interpretation.
 
+* **[CSE 141: Lab 5 - Register Allocation](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-141:-Lab-5-%E2%80%90-Allocation)**
+  Focused on implementing register allocation using Python as part of the compiler construction process. Gained experience with control-flow analysis, dataflow algorithms, graph theory, register allocation, and target code generation.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
