@@ -140,6 +140,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 141: Lab 3 - Gee Parser](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-141-%E2%80%90-Lab-3:-Gee-Parser)**
   Focused on developing a recursive descent parser for the Gee programming language using Python. Gained experience with recursive descent parsing, regular expressions, abstract syntax representations, indentation handling, and compiler fundamentals.
 
+* **[CSE 141: Lab 4 - Low IR](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-141:-Lab-4-%E2%80%90-Low-IR)**
+  Focused on implementing Intermediate Representation (IR) lowering using Python as part of the compiler construction process. Gained experience with compiler lowering, intermediate code generation, control-flow structures, recursive processing, and program interpretation.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
