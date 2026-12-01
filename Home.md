@@ -149,6 +149,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 180: Lab 2 - Safedrive Node](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Lab-2-%E2%80%90-Safedrive)**
   Focused on developing a robot safety controller using C++ and ROS 2 (Robot Operating System). Gained experience with ROS 2 communication, C++ programming, publisher-subscriber architecture, velocity control, and robot safety mechanisms.
 
+* **[CSE 180: Lab 3 - GoToGoal Node](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Lab-3-%E2%80%90-GoToGoal)**
+  Focused on developing a Go-to-Goal robot navigation controller using C++ and ROS 2 (Robot Operating System). Gained experience with ROS 2 communication, odometry processing, coordinate transformations, quaternion orientation, and autonomous robot navigation.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
