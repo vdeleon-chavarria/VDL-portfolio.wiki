@@ -146,6 +146,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 141: Lab 5 - Register Allocation](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-141:-Lab-5-%E2%80%90-Allocation)**
   Focused on implementing register allocation using Python as part of the compiler construction process. Gained experience with control-flow analysis, dataflow algorithms, graph theory, register allocation, and target code generation.
 
+* **[CSE 180: Lab 2 - Safedrive Node](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Lab-2-%E2%80%90-Safedrive)**
+  Focused on developing a robot safety controller using C++ and ROS 2 (Robot Operating System). Gained experience with ROS 2 communication, C++ programming, publisher-subscriber architecture, velocity control, and robot safety mechanisms.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
@@ -178,6 +181,11 @@ Coursework at **UC Merced** provides the theoretical and practical foundation fo
 * **Instructor:** Pengfei Su
 * **Term:** Spring 2026  
 * **Course Description:** Explores basic concepts and techniques in compiler construction. Examines topics such as, lexical analysis, finite automata, parsing, context-sensitive analysis, intermediate representation, code shape analysis, code optimizations, code generation, and register allocation.
+
+### 6. CSE 180 – Introduction to Robotics
+* **Instructor:** Stefano Carpin
+* **Term:** Fall 2026  
+* **Course Description:** Covers the basic of robotics focusing on the algorithmic side, rather than technology. Introduces basic computational techniques concerning spatial modeling, planning, and sensor processing. The course has a strong hands-on component. Implementation of different techniques in simulation will complement the theoretical lectures.
 
 *(Additional courses will be added here as documentation is published.)*
 
