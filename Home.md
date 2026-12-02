@@ -152,6 +152,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 180: Lab 3 - GoToGoal Node](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Lab-3-%E2%80%90-GoToGoal)**
   Focused on developing a Go-to-Goal robot navigation controller using C++ and ROS 2 (Robot Operating System). Gained experience with ROS 2 communication, odometry processing, coordinate transformations, quaternion orientation, and autonomous robot navigation.
 
+* **[CSE 180: Lab 4 - Patrol Node](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Lab-4-%E2%80%90-Patrol)**
+  Focused on developing an autonomous robot patrol controller using C++ and ROS 2 (Robot Operating System). Gained experience with ROS 2 communication, waypoint navigation, sensor integration, coordinate transformations, obstacle detection, and autonomous robotic control.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
