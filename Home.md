@@ -155,6 +155,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 180: Lab 4 - Patrol Node](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Lab-4-%E2%80%90-Patrol)**
   Focused on developing an autonomous robot patrol controller using C++ and ROS 2 (Robot Operating System). Gained experience with ROS 2 communication, waypoint navigation, sensor integration, coordinate transformations, obstacle detection, and autonomous robotic control.
 
+* **[CSE 180: Lab 5 - Scout Node](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Lab-5-%E2%80%90-Scout)**
+  Focused on developing an autonomous robot scouting controller using C++ and ROS 2 (Robot Operating System). Gained experience with ROS 2 communication, sensor processing, coordinate transformations, state management, and autonomous robotic navigation.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
