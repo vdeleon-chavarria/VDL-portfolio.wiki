@@ -158,6 +158,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 180: Lab 5 - Scout Node](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Lab-5-%E2%80%90-Scout)**
   Focused on developing an autonomous robot scouting controller using C++ and ROS 2 (Robot Operating System). Gained experience with ROS 2 communication, sensor processing, coordinate transformations, state management, and autonomous robotic navigation.
 
+* **[CSE 180: Final Project - Search the warehouse](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Final-Project-%E2%80%90-Search)**
+  Focused on developing an autonomous warehouse search-and-rescue robot using C++, Python, ROS 2, Nav2, and YOLOv8. Gained experience with autonomous robotics, computer vision, sensor fusion, robot localization, path planning, and ROS 2 system integration.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
