@@ -161,6 +161,9 @@ Explore technical documentation, system architecture overviews, and sanitized co
 * **[CSE 180: Final Project - Search the warehouse](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-180:-Final-Project-%E2%80%90-Search)**
   Focused on developing an autonomous warehouse search-and-rescue robot using C++, Python, ROS 2, Nav2, and YOLOv8. Gained experience with autonomous robotics, computer vision, sensor fusion, robot localization, path planning, and ROS 2 system integration.
 
+* **[CSE 107: Lab 1 - Simple Image Manipulation in Python](https://github.com/vdeleon-chavarria/VDL-portfolio/wiki/CSE-107:-Lab-1-%E2%80%90-Image-Manipulation)**
+  Focused on performing basic digital image processing operations using Python, NumPy, and Pillow (PIL). Gained experience with Python programming, multidimensional arrays, image manipulation, numerical operations, and fundamental digital image processing techniques.
+
 *(Additional project pages and deep dives will be added here as documentation is published.)*
 
 ---
@@ -198,6 +201,11 @@ Coursework at **UC Merced** provides the theoretical and practical foundation fo
 * **Instructor:** Stefano Carpin
 * **Term:** Fall 2026  
 * **Course Description:** Covers the basic of robotics focusing on the algorithmic side, rather than technology. Introduces basic computational techniques concerning spatial modeling, planning, and sensor processing. The course has a strong hands-on component. Implementation of different techniques in simulation will complement the theoretical lectures.
+
+### 7. CSE 107 – Introduction to Digital Image Processing
+* **Instructor:** Shawn Newsam
+* **Term:** Fall 2026  
+* **Course Description:** Overview of digital image processing including visual perception, image formation, spatial transformations, image enhancement, color image representations and processing, edge detection, image segmentation, and morphological image processing.
 
 *(Additional courses will be added here as documentation is published.)*
 
